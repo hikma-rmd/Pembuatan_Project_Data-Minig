@@ -1,3 +1,2 @@
 streamlit
 Orange3
-pickle
